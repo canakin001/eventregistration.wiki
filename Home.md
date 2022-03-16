@@ -1,12 +1,12 @@
 # RESTful Service Endpoints
 
 
-##  **AddressController**
+*  **AddressController**
 
-  * @GetMapping -> “/address/all”, “/address/all/”
-    * Description: gets all addresses in persisted in database
-    * Parameters: none
-    * Return value: List of AddressDto
+    * @GetMapping -> “/address/all”, “/address/all/”
+      * Description: gets all addresses in persisted in database
+      * Parameters: none
+      * Return value: List of AddressDto
 
 
   * @GetMapping -> “/address/{id}”, “/address/{id}/”
