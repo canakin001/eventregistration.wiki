@@ -1,7 +1,7 @@
 # RESTful Service Endpoints
 
 
-#  **AddressController**
+##  **AddressController**
 
   * @GetMapping -> “/address/all”, “/address/all/”
     * Description: gets all addresses in persisted in database
@@ -25,7 +25,7 @@
     * Return value: AddressDto
 
 
-# **CustomerController**
+## **CustomerController**
 
   * @GetMapping -> “/customer/view/all”, “/customer/view/all/”
     * Description: gets all customers persisted in database
@@ -64,7 +64,7 @@
     * Parameters: Integer customerId/RoleId
     * Return value: void
 
-#  **ItemOrderController**
+##  **ItemOrderController**
 
   * @GetMapping -> “/itemOrder/all”, “/itemOrder/all/”
     * Description: gets all ItemOrders persisted in database
@@ -86,7 +86,7 @@
     * Parameters: Customer customer
     * Return value: List<ItemOrderDto>
 
- # **OwnerController**
+ ## **OwnerController**
 
   * @GetMapping -> "/owner/view", "/owner/view"
     * Description: Retrieve the owner from the database
@@ -114,7 +114,7 @@
     * Return value: none
 
 
-# **PersonController**
+## **PersonController**
 
   * @GetMapping -> "person/view/all", "person/view/all/"
     * Description: gets all people in the database
@@ -141,7 +141,7 @@
     * Parameters: integer personId
     * Return value: none
 
-# **Item Routes /item**
+## **ItemController**
 
 * **Get All Item "/item/view/all" or "/item/view/all/"**
   * description: get all items persisted in the database
@@ -180,7 +180,7 @@
 
 
 
-# **SpecificItem Routes /specificItem**
+## **SpecificItem Controller**
 
 * **Get All SpecificItem "/specificItem/view/all" or "/specificItem/view/all/"**
   * description: get all specific items persisted in the database
@@ -208,7 +208,7 @@
   * output: void
 
 
-# **BusinessScheduleController**
+## **BusinessScheduleController**
 
 
 * @GetMapping -> “/businessSchedule/all”, “/businessSchedule/all/”
@@ -236,7 +236,7 @@
   * Parameters: Integer businessScheduleID
   * Return value: void
 
-# **EmployeeShiftController**
+## **EmployeeShiftController**
 
 * @GetMapping -> "/employeeShift/all", "/employeeShift/all/"
   * Description: gets all employee shifts persisted in the database
