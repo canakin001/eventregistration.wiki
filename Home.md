@@ -262,3 +262,52 @@
   * Description: deletes all employee shifts with this Id from the database
   * Parameters: Integer id 
   * Return value: void
+
+# Software Quality Assurance Plan:
+> Unit testing based on JUnit framework covers Service Tests and Persistence Tests. The Dtos and Controllers are not covered by unit testing. Instead, they are covered by integration testing in Postman.
+//insert code coverage metrics from EclEmma here
+
+* Service Tests:
+The Service Tests are done using the JUnit framework. A Service Test class holds an instance of a Repository and a Service class and calls each Service method. If an incorrect input is passed as a parameter, the Service Test Class ensures that the correct error message is displayed.  If the parameters are correct, then the Service Test class will assert that the method functions correctly.
+> Example: TestItemService holds an instance of the Item class and calls its methods, asserting afterwards that the method behaves as intended.	
+//can include pictures of tests passing as an example here
+
+* Persistence Tests:
+The Persistence Tests are done using the JUnit framework. Each Persistence Test class holds an instance of required repositories. The purpose of the persistence tests is to ensure that the persisting of data to the database and its retrieval both work.
+For each persistence test, an instance of a class from the domain model is created, persisted, set to null, and recovered using an instance of a repository. The tests then ensure that the recovered object has equal fields to the object that was persisted.
+//can include pictures of tests passing as an example here
+
+* Controller and Dto Tests:
+//add Postman testing here
+
+
+
+# Meeting Minutes:
+March 8 2022: 1 hour meeting
+Discussion of domain model
+Adaptation of domain model to accommodate for SpecificItem and Owner’s password
+Delegation and discussion of controllers and service classes.
+March 10 2022: 1 hour meeting
+Discussion of implementation of scheduling functionality of CostLo for store and employees. 
+Delegation of code development for newly created model changes.
+Delegation of controller testing and service test files.
+March 12 2022:
+General discussion and debugging of problems encountered during controller and service testing.
+Addressing of common merge issues caused by changes in model and dao while service testing.
+March 14 2022:
+Addressing issues while debugging controllers methods with Postman.
+March 15 2022:
+Discussing of Use-Case implementation, general controller finalizations and discussion of integration testing.
+
+
+# Key design decisions: 
+Added SpecificItem class to avoid data duplication
+Item class has two enums in order to keep track of what kind of item it is (Household, Food, Electronics, Toy) as well as its availability (Unavailable, Online, PickUp, InPerson): ItemType and Availability.
+Addition of BusinessSchedule class, along with persistence, dao, dto, controller and more.
+Addition of EmployeeSchedule class, along with persistence, dao, dto, controller and more.
+While many use cases are undergone by the customer, use case methods that pertain to to updating, deleting and creating itemOrders and specificItems should be located in their respective controllers, and solely called by the customer. This was done to ensure good practice.
+//add more here
+
+# Success Spectrum:
+![Screen Shot 2022-03-12 at 2 37 33 AM](https://user-images.githubusercontent.com/89990471/158008768-9ccaead5-4489-4a9f-aef9-fc1cb4f35644.png)
+![Screen Shot 2022-03-12 at 2 37 54 AM](https://user-images.githubusercontent.com/89990471/158008784-1e6e0baf-10ab-40a2-a2ef-31c20a488e3e.png)
